@@ -26,7 +26,7 @@ return {
         { name = "ToDC",  category = "TimelessManor", suggestedTime = { min = "5", sec = "5" } },
         --StarryNight
         { name = "SoEA",  category = "StarryNight", suggestedTime = { min = "5", sec = "5" } },
-        
+        { name = "ToIF",  category = "StarryNight", suggestedTime = { min = "10", sec = "5" } },    
     },
     TowerRush = {
         -- PoMTR lives in Games/EToH/Pit-of-Misery/ and is pinned to the original PoM
