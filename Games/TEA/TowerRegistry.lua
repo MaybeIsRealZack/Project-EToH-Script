@@ -9,6 +9,7 @@ local Categories = {
     ["Pit-of-Misery"] = 121814103864070,
     TheEternalAbyss = 15873244701,
     TimelessManor = 131042387601353,
+    StarryNight = 137721171983074
 }
 
 return {
@@ -16,8 +17,16 @@ return {
     Towers = {
         --The Eternal Abyss
         { name = "ToMH",  category = "TheEternalAbyss", suggestedTime = { min = "16", sec = "5" } },
+        --PitOfMisery
+        { name = "ToG",  category = "Pit-of-Misery", suggestedTime = { min = "3", sec = "5" } },
+        { name = "ToP",  category = "Pit-of-Misery", suggestedTime = { min = "3", sec = "5" } },
+        { name = "ToVH",  category = "Pit-of-Misery", suggestedTime = { min = "3", sec = "5" } },
+        { name = "WAT",  category = "Pit-of-Misery", suggestedTime = { min = "3", sec = "5" } },
         --TimelessManor
         { name = "ToDC",  category = "TimelessManor", suggestedTime = { min = "5", sec = "5" } },
+        --StarryNight
+        { name = "SoEA",  category = "StarryNight", suggestedTime = { min = "5", sec = "5" } },
+        
     },
     TowerRush = {
         -- PoMTR lives in Games/EToH/Pit-of-Misery/ and is pinned to the original PoM
